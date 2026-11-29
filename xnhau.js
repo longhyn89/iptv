@@ -4,7 +4,7 @@
 // Tuong thich SmartTube / Rhino Engine
 // =============================================================================
 
-var BASEURL = "https://xnhau.art";
+var BASEURL = "https://xnhau.ski";
 
 function getManifest() {
     return JSON.stringify({
@@ -12,8 +12,8 @@ function getManifest() {
         "name": "xNhau (ALL)",
         "description": "Kho clip và phim xNhau hot nhất, cập nhật liên tục.",
         "info": "Nguồn phim xNhau chất lượng cao HD/FHD.",
-        "version": "1.0.8",
-        "baseUrl": "https://xnhau.art",
+        "version": "1.0.9",
+        "baseUrl": "https://xnhau.ski",
         "iconUrl": "https://raw.githubusercontent.com/hieu-TQS/movie-SuperOK/refs/heads/main/icons/xnhau.png",
         "isEnabled": true,
         "isAdult": true,
