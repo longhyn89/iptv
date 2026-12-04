@@ -42,7 +42,8 @@ https://livesct.vtvprime.vn/mean/VTV5_HD/manifest.mpd
 https://livesct.vtvprime.vn/mean/VTV6/manifest.mpd
 #EXTINF:-1 tvg-id="vtv6hd" group-title="📦| VTV" tvg-logo="https://i.imgur.com/jLV7C18.png", VTV6 Dự Phòng
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtv6
+#https://vmttv.dpdns.org/tv360/?id=vtv6
+https://vmttv.dpdns.org/tv360/mpd.php?id=10043&cdn=1
 #EXTINF:-1 tvg-id="vtv7hd" group-title="📦| VTV" tvg-logo="https://i.ibb.co/Z89vrHX/VTV7-cc.webp", VTV7
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
