@@ -1,9 +1,9 @@
 // =============================================================================
 // SexLive.porn Plugin (Tương thích 100% Rhino JS & Android TV)
-// https://sexlive.porn/
+// https://sexlive.hot/
 // =============================================================================
 
-var BASEURL = "https://sexlive.porn";
+var BASEURL = "https://sexlive.hot";
 
 function getManifest() {
     return JSON.stringify({
@@ -11,7 +11,7 @@ function getManifest() {
         "name": "SexLive Porn",
         "description": "Nguồn livestream và video trực tuyến SexLive.porn Full HD.",
         "info": "Nguồn livestream và video trực tuyến SexLive.porn Full HD.",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "baseUrl": BASEURL,
         "iconUrl": "https://raw.githubusercontent.com/hieu-TQS/movie-SuperOK/refs/heads/main/icons/sexlive.ico",
         "isEnabled": true,
@@ -568,7 +568,7 @@ function parseDetailResponse(html, url) {
                 "isEmbed": false,
                 "mimeType": "application/x-mpegURL",
                 "headers": {
-                    "Referer": "https://sexlive.porn/",
+                    "Referer": "https://sexlive.hot/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
                 }
             });
@@ -586,7 +586,7 @@ function parseDetailResponse(html, url) {
                             "isEmbed": false,
                             "mimeType": "application/x-mpegURL",
                             "headers": {
-                                "Referer": "https://sexlive.porn/",
+                                "Referer": "https://sexlive.hot/",
                                 "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
                             }
                         });
@@ -602,7 +602,7 @@ function parseDetailResponse(html, url) {
                     "isEmbed": false,
                     "mimeType": "application/x-mpegURL",
                     "headers": {
-                        "Referer": "https://sexlive.porn/",
+                        "Referer": "https://sexlive.hot/",
                         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
                     }
                 });
@@ -616,7 +616,7 @@ function parseDetailResponse(html, url) {
                     "isEmbed": false,
                     "mimeType": "application/x-mpegURL",
                     "headers": {
-                        "Referer": "https://sexlive.porn/",
+                        "Referer": "https://sexlive.hot/",
                         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
                     }
                 });
