@@ -947,7 +947,7 @@ https://vmttv.dpdns.org/tv360/mpd.php?id=9958&cdn=1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6db5c5c963365f6fafa1a23b8a06bd67:1a0727fcea62de4e4471ebb0aaaec628
 #https://vmttv.dpdns.org/tv360/?id=tv360-12
-https://vmttv.dpdns.org/tv360/mpd.php?id=10001&cdn=1
+https://vmttv.dpdns.org/tv360/mpd.php?id=10001&cdn=2
 #EXTINF:-1 tvg-id="tv360plus13" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/05/15/01/1778782670293/dd4067f28084_640_360.png", TV360+13
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
