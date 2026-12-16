@@ -772,7 +772,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9852
 #https://liveh12.vtvprime.vn/hls/ARIRANG/03.m3u8
 #https://live.fptplay53.net/fnxhd2/arirang_hls.smil/chunklist.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=111
-#EXTINF:-1 tvg-id="" group-title="🌏| Quốc tế" tvg-logo="https://i.ibb.co/QPtBrky/NHKW-BEARTV.png", NHK World
+#EXTINF:-1 tvg-id="nhkworld" group-title="🌏| Quốc tế" tvg-logo="https://i.ibb.co/QPtBrky/NHKW-BEARTV.png", NHK World
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://liveh12.vtvprime.vn/hls/NHKWORLD/03.m3u8
 #https://live.fptplay53.net/fnxhd2/nhkworld_vhls.smil/chunklist.m3u8
