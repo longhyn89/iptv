@@ -4,7 +4,8 @@
 https://livesct.vtvprime.vn/mean/VTV1_HD/manifest.mpd
 #EXTINF:-1 tvg-id="vtv1hd" group-title="📦| VTV" tvg-logo="https://i.ibb.co/ySDjzg0/VTV1-cc.webp" ,VTV1 Dự Phòng
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtv1
+#https://vmttv.dpdns.org/tv360/?id=vtv1
+https://vmttv.dpdns.org/VTVGo/?vtv1-hd
 #EXTINF:-1 tvg-id="vtv2hd" group-title="📦| VTV" tvg-logo="https://i.ibb.co/G0PXW8r/VTV2-cc.webp", VTV2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
@@ -43,7 +44,7 @@ https://livesct.vtvprime.vn/mean/VTV6/manifest.mpd
 #EXTINF:-1 tvg-id="vtv6hd" group-title="📦| VTV" tvg-logo="https://i.imgur.com/jLV7C18.png", VTV6 Dự Phòng
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://vmttv.dpdns.org/tv360/?id=vtv6
-https://vmttv.dpdns.org/tv360/mpd.php?id=10043&cdn=1
+https://vmttv.dpdns.org/VTVGo/?vtv6-hd
 #EXTINF:-1 tvg-id="vtv7hd" group-title="📦| VTV" tvg-logo="https://i.ibb.co/Z89vrHX/VTV7-cc.webp", VTV7
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
@@ -70,10 +71,12 @@ https://liveatmvng.vtvprime.vn/live/data8/VTV9_HD/Live_DASHDRM/VTV9_HD.mpd
 https://livesct.vtvprime.vn/mean/VTV6_HD/manifest.mpd
 #EXTINF:-1 tvg-id="vtv5hdtnb" group-title="📦| VTV" tvg-logo="https://i.ibb.co/Qrt7Qmp/ccvtv5-TNB.webp", VTV5 Tây Nam Bộ
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
+#https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
+https://vmttv.dpdns.org/VTVGo/?vtv5-tay-nam-bo
 #EXTINF:-1 tvg-id="vtv5hdtn" group-title="📦| VTV" tvg-logo="https://i.ibb.co/Fxzdz7v/ccvtv5TN.webp", VTV5 Tây Nguyên
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
+#https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
+https://vmttv.dpdns.org/VTVGo/?vtv5-tay-nguyen
 #EXTINF:-1 tvg-id="vietnamtoday" group-title="📦| VTV" tvg-logo="https://i.ibb.co/zTMvHrSm/Vietnam-Today.jpg", Việt Nam Today
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
