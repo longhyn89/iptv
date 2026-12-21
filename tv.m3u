@@ -369,6 +369,73 @@ https://liveatmvng.vtvprime.vn/live/data8/SCTV22/Live_DASHDRM/SCTV22.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"kSHr4pO8Rs2J5dg6eMGlPA","k":"koVhWkkaQk-wJfno1XG81Q"}],"type":"temporary"}
 https://liveatmvng.vtvprime.vn/live/data8/SCTVPHIM/Live_DASHDRM/SCTVPHIM.mpd
+
+
+
+#EXTINF:-1 tvg-id="sctv1hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/DYVGW60/sctv1-hd-BEARTV.png", SCTV1 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv1
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
+#EXTINF:-1 tvg-id="sctv2hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/cctcsNH/sctv2-hd-BEARTV.png", SCTV2 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv2
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv2-57c3884d
+#EXTINF:-1 tvg-id="sctv3hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/bW9fKGv/sctv3-hd-BEARTV.png", SCTV3 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv3
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv3-hd-cf3adaca
+#EXTINF:-1 tvg-id="sctv4hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/2N5hVDx/sctv4-hd-BEARTV.png", SCTV4 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv4
+#https://tv.vietanhtv.top/sctv/tv.php?id=sctv4-ae779f7e
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/playlist_720p.m3u8
+#EXTINF:-1 tvg-id="sctv5hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/8DMRX6x/SCTV5.png", SCTV5 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv5
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592
+#EXTINF:-1 tvg-id="sctv6hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/DDf1zhNX/SCTV6-logo-2011.webp", SCTV6 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv6
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv6-202e4566
+#EXTINF:-1 tvg-id="sctv7hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/X8fCcpx/sctv7-hd-BEARTV.png", SCTV7 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv7
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv7-ef7e259a
+#EXTINF:-1 tvg-id="sctv8hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/0tVLK8b/sctv8-BEARTV.png", SCTV8 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv8
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv8-c12d138b
+#EXTINF:-1 tvg-id="sctv9hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/VLJrprr/sctv9-hd-BEARTV.png", SCTV9 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv9
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv9-cdd19ab2
+#EXTINF:-1 tvg-id="sctv10hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/LhqTgJ6N/SCTV10-logo-2011.webp", SCTV10 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv10
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv10-0faf313b
+#EXTINF:-1 tvg-id="sctv11hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/Jy3cThG/sctv11-hd-BEARTV.png", SCTV11 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv11
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv11-1d565c47
+#EXTINF:-1 tvg-id="sctv12hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/nDbnG8h/sctv12-hd-BEARTV.png", SCTV12 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv12
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv12-b0d6c023
+#EXTINF:-1 tvg-id="sctv13hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/YXt8w8v/sctv13-hd-BEARTV.png", SCTV13 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv13
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv13-67f88fcb
+#EXTINF:-1 tvg-id="sctv14hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/n8YQ0hB/sctv14-hd-BEARTV.png", SCTV14 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv14
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv14-789c9f45
+#EXTINF:-1 tvg-id="sctv16hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/CMr9xN0/sctv16-hd-BEARTV.png", SCTV16 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv16
+#https://tv.vietanhtv.top/sctv/tv.php?id=sctv16-dd1535e8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/playlist_720p.m3u8
+#EXTINF:-1 tvg-id="sctv18hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/72PK5Nr/sctv18-hd-BEARTV.png", SCTV18 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv18
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv18-398b0b4e
+#EXTINF:-1 tvg-id="sctv19hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/gMJ1GRG/sctv19-hd-BEARTV.png", SCTV19 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv19
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv19-bf00bd02
+#EXTINF:-1 tvg-id="sctv21hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/njnhPPB/sctv21-hd-BEARTV.png", SCTV21 HD
+#https://vmttv.dpdns.org/VTVGo/?sctv21
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv-21-57de221a
+#EXTINF:-1 tvg-id="sctvhdpth" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/G561126/SCTVTH-BEARTV.png", SCTV HD Phim Tổng Hợp
+#https://vmttv.dpdns.org/VTVGo/?sctvphim
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv-phim-tong-hop-e6d2df88
+
+
+
+
+
 #EXTINF:-1 tvg-id="tvbvn" group-title="💚| SCTV" tvg-logo="https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg", TVB VIỆT NAM
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="htv1" group-title="💛| HTV/HTVC" tvg-logo="https://i.ibb.co/TL3rgJd/htv1.webp", HTV1 HD
@@ -868,7 +935,6 @@ https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
 https://vmttv.dpdns.org/tv360/?id=hgtv
 #EXTINF:-1 tvg-id="historyhd" group-title="🌏| Quốc tế" tvg-logo="https://img-zlr1.tv360.vn/image1/2024/06/03/22/1717427367441/869de47c9504_640_360.png", History HD
 https://vmttv.dpdns.org/tv360/?id=history-hd
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://iptvboss.xyz/logos/USA/TennisChannel.us.png" group-title="🌏| Quốc tế", Tennis Channel
 http://line.watchtivo-8k.com/play/live.php?mac=00:1A:79:22:02:62&stream=1972847&extension=ts&play_token=Wercz9KNvG
 #EXTINF:-1 tvg-id="plex.tv.Tennis.Channel.2.plex" tvg-logo="https://iptvboss.xyz/logos/USA/T2TennisChannel.us.png" group-title="🌏| Quốc tế", T2 Tennis Channel
@@ -878,13 +944,6 @@ http://line.watchtivo-8k.com/play/live.php?mac=00:1A:79:22:02:62&stream=1972847&
 #KODIPROP:inputstream.adaptive.license_key=59f50679c9e60963bd0cb6640992aaaa:8685817c4d31f322e08940feeae2855a
 #https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd
-
-
-
-
-
-
-
 #EXTINF:-1 tvg-id="tv360plus1" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1095,65 +1154,7 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 
 
 
-#EXTINF:-1 tvg-id="sctv1hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/DYVGW60/sctv1-hd-BEARTV.png", SCTV1 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv1
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
-#EXTINF:-1 tvg-id="sctv2hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/cctcsNH/sctv2-hd-BEARTV.png", SCTV2 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv2
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv2-57c3884d
-#EXTINF:-1 tvg-id="sctv3hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/bW9fKGv/sctv3-hd-BEARTV.png", SCTV3 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv3
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv3-hd-cf3adaca
-#EXTINF:-1 tvg-id="sctv4hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/2N5hVDx/sctv4-hd-BEARTV.png", SCTV4 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv4
-#https://tv.vietanhtv.top/sctv/tv.php?id=sctv4-ae779f7e
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/playlist_720p.m3u8
-#EXTINF:-1 tvg-id="sctv5hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/8DMRX6x/SCTV5.png", SCTV5 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv5
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592
-#EXTINF:-1 tvg-id="sctv6hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/DDf1zhNX/SCTV6-logo-2011.webp", SCTV6 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv6
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv6-202e4566
-#EXTINF:-1 tvg-id="sctv7hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/X8fCcpx/sctv7-hd-BEARTV.png", SCTV7 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv7
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv7-ef7e259a
-#EXTINF:-1 tvg-id="sctv8hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/0tVLK8b/sctv8-BEARTV.png", SCTV8 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv8
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv8-c12d138b
-#EXTINF:-1 tvg-id="sctv9hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/VLJrprr/sctv9-hd-BEARTV.png", SCTV9 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv9
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv9-cdd19ab2
-#EXTINF:-1 tvg-id="sctv10hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/LhqTgJ6N/SCTV10-logo-2011.webp", SCTV10 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv10
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv10-0faf313b
-#EXTINF:-1 tvg-id="sctv11hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/Jy3cThG/sctv11-hd-BEARTV.png", SCTV11 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv11
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv11-1d565c47
-#EXTINF:-1 tvg-id="sctv12hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/nDbnG8h/sctv12-hd-BEARTV.png", SCTV12 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv12
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv12-b0d6c023
-#EXTINF:-1 tvg-id="sctv13hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/YXt8w8v/sctv13-hd-BEARTV.png", SCTV13 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv13
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv13-67f88fcb
-#EXTINF:-1 tvg-id="sctv14hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/n8YQ0hB/sctv14-hd-BEARTV.png", SCTV14 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv14
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv14-789c9f45
-#EXTINF:-1 tvg-id="sctv16hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/CMr9xN0/sctv16-hd-BEARTV.png", SCTV16 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv16
-#https://tv.vietanhtv.top/sctv/tv.php?id=sctv16-dd1535e8
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/playlist_720p.m3u8
-#EXTINF:-1 tvg-id="sctv18hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/72PK5Nr/sctv18-hd-BEARTV.png", SCTV18 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv18
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv18-398b0b4e
-#EXTINF:-1 tvg-id="sctv19hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/gMJ1GRG/sctv19-hd-BEARTV.png", SCTV19 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv19
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv19-bf00bd02
-#EXTINF:-1 tvg-id="sctv21hd" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/njnhPPB/sctv21-hd-BEARTV.png", SCTV21 HD
-#https://vmttv.dpdns.org/VTVGo/?sctv21
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-21-57de221a
-#EXTINF:-1 tvg-id="sctvhdpth" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/G561126/SCTVTH-BEARTV.png", SCTV HD Phim Tổng Hợp
-#https://vmttv.dpdns.org/VTVGo/?sctvphim
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-phim-tong-hop-e6d2df88
+
 #EXTINF:-1 tvg-id="onsports" group-title="Dự Phòng" tvg-logo="https://assets-vtvcab.gviet.vn/images/hq/posters/_ports_ng_logo_04202212.jpg", ON SPORTS
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
