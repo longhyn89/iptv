@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="vtv1hd" group-title="📦| VTV" tvg-logo="https://i.ibb.co/ySDjzg0/VTV1-cc.webp" ,VTV1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://livesct.vtvprime.vn/mean/VTV1_HD/manifest.mpd
-#EXTINF:-1 tvg-id="vtv1hd" group-title="📦| VTV" tvg-logo="https://i.ibb.co/ySDjzg0/VTV1-cc.webp" ,VTV1 Dự Phòng
+#EXTINF:-1 tvg-id="vtv1" group-title="📦| VTV" tvg-logo="https://i.ibb.co/ySDjzg0/VTV1-cc.webp" ,VTV1 Dự Phòng
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://vmttv.dpdns.org/tv360/?id=vtv1
 https://vmttv.dpdns.org/VTVGo/?vtv1-hd
@@ -41,7 +41,7 @@ https://livesct.vtvprime.vn/mean/VTV5_HD/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
 https://livesct.vtvprime.vn/mean/VTV6/manifest.mpd
-#EXTINF:-1 tvg-id="vtv6hd" group-title="📦| VTV" tvg-logo="https://i.imgur.com/jLV7C18.png", VTV6 Dự Phòng
+#EXTINF:-1 tvg-id="vtv6" group-title="📦| VTV" tvg-logo="https://i.imgur.com/jLV7C18.png", VTV6 Dự Phòng
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://vmttv.dpdns.org/tv360/?id=vtv6
 https://vmttv.dpdns.org/VTVGo/?vtv6-hd
@@ -251,13 +251,9 @@ https://tv.vietanhtv.top/sctv/tv.php?id=sctv2-57c3884d
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"oUUi3UY9SQ6KQ8a1o_f9ug","k":"fwL3eL55Q2uzYpOiONKOMA"}],"type":"temporary"}
 https://liveatmvng.vtvprime.vn/live/data8/SCTV3/Live_DASHDRM/SCTV3.mpd
-#EXTINF:-1 tvg-id="sctv3hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/bW9fKGv/sctv3-hd-BEARTV.png", SCTV3 HD Dự Phòng
+#EXTINF:-1 tvg-id="sctv3" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/bW9fKGv/sctv3-hd-BEARTV.png", SCTV3 HD Dự Phòng
 #https://vmttv.dpdns.org/VTVGo/?sctv3
 https://tv.vietanhtv.top/sctv/tv.php?id=sctv3-hd-cf3adaca
-
-
-
-
 #EXTINF:-1 tvg-id="sctv4hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/2N5hVDx/sctv4-hd-BEARTV.png", SCTV4 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
@@ -265,6 +261,10 @@ https://tv.vietanhtv.top/sctv/tv.php?id=sctv3-hd-cf3adaca
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"kSHr4pO8Rs2J5dg6eMGlPA","k":"koVhWkkaQk-wJfno1XG81Q"}],"type":"temporary"}
 https://liveatmvng.vtvprime.vn/live/data8/SCTV4/Live_DASHDRM/SCTV4.mpd
+#EXTINF:-1 tvg-id="sctv4" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/2N5hVDx/sctv4-hd-BEARTV.png", SCTV4 HD Dự Phòng
+#https://vmttv.dpdns.org/VTVGo/?sctv4
+#https://tv.vietanhtv.top/sctv/tv.php?id=sctv4-ae779f7e
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="sctv5hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/8DMRX6x/SCTV5.png", SCTV5 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://vmttv.dpdns.org/VTVGo/?sctv5
@@ -280,6 +280,13 @@ https://tv.vietanhtv.top/sctv/tv.php?id=sctv6-202e4566
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"kSHr4pO8Rs2J5dg6eMGlPA","k":"koVhWkkaQk-wJfno1XG81Q"}],"type":"temporary"}
 https://liveatmvng.vtvprime.vn/live/data8/SCTV7/Live_DASHDRM/SCTV7.mpd
+#EXTINF:-1 tvg-id="sctv7" group-title="Dự Phòng" tvg-logo="https://i.ibb.co/X8fCcpx/sctv7-hd-BEARTV.png", SCTV7 HD Dự Phòng
+#https://vmttv.dpdns.org/VTVGo/?sctv7
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv7-ef7e259a
+
+
+
+
 #EXTINF:-1 tvg-id="sctv8hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/0tVLK8b/sctv8-BEARTV.png", SCTV8 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
