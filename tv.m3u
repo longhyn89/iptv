@@ -651,111 +651,141 @@ https://vmttv.dpdns.org/tv360/?id=dak-lak
 #https://live.fptplay53.net/fnxsd1/dienbien_hls.smil/chunklist.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?vid=52
 https://vmttv.dpdns.org/tv360/?id=dien-bien
-
-
-
-
 #EXTINF:-1 tvg-id="dongnai1" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/9TBsXRP/dongnai1-BEARTV.png", ĐNRTV1 HD | TH Đồng Nai 1
 #https://live.fptplay53.net/epzsd1/dongnai1_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=53
+#https://freem3u.xyz/api/live/play.m3u8?vid=53
+https://vmttv.dpdns.org/tv360/?id=dong-nai-1
 #EXTINF:-1 tvg-id="dongnai2" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/6B0LCKJ/dongnai2-BEARTV.png", ĐNRTV2 HD | TH Đồng Nai 2
 #https://live.fptplay53.net/epzsd1/dongnai2_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=255
+#https://freem3u.xyz/api/live/play.m3u8?vid=255
+https://vmttv.dpdns.org/tv360/?id=dong-nai
 #EXTINF:-1 tvg-id="dongnai3" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/t3vKMfg/135.png", ĐNRTV3 | TH Đồng Nai 3
 #https://live.fptplay53.net/epzsd1/dongnai3_hls.smil/chunklist.m3u8
 https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3
 #EXTINF:-1 tvg-id="dongthap1" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/3N22Nd4/TH-T-BEARTV.png", THĐT1 HD | TH Đồng Tháp
 #https://vpsttt.vietanhtv.top/tv360/tv360.php?id=54
 #https://live.fptplay53.net/epzhd2/dongthap01_vhls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=54
+#https://freem3u.xyz/api/live/play.m3u8?vid=54
+https://vmttv.dpdns.org/tv360/?id=dong-thap-1
 #EXTINF:-1 tvg-id="dongthap2" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/Fm6ZT1J/thdt2-BEARTV.png", THĐT2 | TH Đồng Tháp
 #https://vpsttt.vietanhtv.top/tv360/tv360.php?id=90
 #https://live.fptplay53.net/epzhd2/mientaythdt02_vhls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=90
+#https://freem3u.xyz/api/live/play.m3u8?vid=90
+https://vmttv.dpdns.org/tv360/?id=dong-thap-2
 #EXTINF:-1 tvg-id="gialai" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/n0XJG3Q/GIALAI-BEARTV.png", THGL HD | TH Gia Lai
 #https://live.fptplay53.net/epzsd1/gialai01_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=55
+#https://freem3u.xyz/api/live/play.m3u8?vid=55
+https://vmttv.dpdns.org/tv360/?id=gia-lai
 #EXTINF:-1 tvg-id="hatinh" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/B6qZLG6/HATINH-BEARTV.png", HTTV HD | TH Hà Tĩnh
 #https://wse.hatinhtv.net/live/httv1/chunklist_w1950881898.m3u8
 #https://live.fptplay53.net/fnxsd1/hatinh_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=58
+#https://freem3u.xyz/api/live/play.m3u8?vid=58
+https://vmttv.dpdns.org/tv360/?id=ha-tinh
 #EXTINF:-1 tvg-id="haiphong" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/xJ0y2Vw/HAIPHONG-BEARTV.png", THP HD | TH Hải Phòng
 #https://live.fptplay53.net/fnxsd1/haiphong_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=60
+#https://freem3u.xyz/api/live/play.m3u8?vid=60
+https://vmttv.dpdns.org/tv360/?id=hai-phong
 #EXTINF:-1 tvg-id="haiphong3" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/72CpJK0/haiphongplus-BEARTV.png", THP+ HD | TH Hải Phòng
 #https://live.mediatech.vn/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8
 #https://live.fptplay53.net/fnxsd1/haiphongplus_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=59
+#https://freem3u.xyz/api/live/play.m3u8?vid=59
+https://vmttv.dpdns.org/tv360/?id=hai-phong-3
 #EXTINF:-1 tvg-id="hungyen" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/wWQtTwr/HUNGYEN-BEARTV.png", HY HD | TH Hưng Yên
 #https://live.fptplay53.net/fnxsd1/hungyen_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=64
+#https://freem3u.xyz/api/live/play.m3u8?vid=64
+https://vmttv.dpdns.org/tv360/?id=hung-yen
 #EXTINF:-1 tvg-id="khanhhoa" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/hWG82NP/KHANHHOA-BEARTV.png", KTV HD | TH Khánh Hòa
 #https://live.fptplay53.net/epzsd1/khanhhoa_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=65
+#https://freem3u.xyz/api/live/play.m3u8?vid=65
+https://vmttv.dpdns.org/tv360/?id=khanh-hoa
 #EXTINF:-1 tvg-id="laichau" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/h9WZ4mk/laichautv-BEARTV.png", LTV HD | TH Lai Châu
 #https://live.fptplay53.net/fnxsd1/laichau_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=68
+#https://freem3u.xyz/api/live/play.m3u8?vid=68
+https://vmttv.dpdns.org/tv360/?id=lai-chau
 #EXTINF:-1 tvg-id="lamdong1" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/YcBXy9Y/LAMDONG-BEARTV.png", LTV HD | TH Lâm Đồng 1
 #https://live.fptplay53.net/epzsd1/lamdong_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=69
+#https://freem3u.xyz/api/live/play.m3u8?vid=69
+https://vmttv.dpdns.org/tv360/?id=lam-dong-1
 #EXTINF:-1 tvg-id="lamdong2" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/YcBXy9Y/LAMDONG-BEARTV.png", LTV HD | TH Lâm Đồng 2
 #https://live.fptplay53.net/epzsd1/lamdong02_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=45
+#https://freem3u.xyz/api/live/play.m3u8?vid=45
+https://vmttv.dpdns.org/tv360/?id=lam-dong-2
 #EXTINF:-1 tvg-id="langson" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/8PdwJC0/LSTV-BEARTV.png", LSTV HD | TH Lạng Sơn
 #https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
 #https://live.fptplay53.net/fnxsd1/langson_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=70
+#https://freem3u.xyz/api/live/play.m3u8?vid=70
+https://vmttv.dpdns.org/tv360/?id=lang-son
 #EXTINF:-1 tvg-id="laocai" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/bdrBV0D/laocaitv-BEARTV.png", THLC HD | TH Lào Cai
 #https://live.baolaocai.vn/channel2/stream.m3u8
 #https://live.fptplay53.net/fnxsd1/laocai_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=71
+#https://freem3u.xyz/api/live/play.m3u8?vid=71
+https://vmttv.dpdns.org/tv360/?id=lao-cai
 #EXTINF:-1 tvg-id="nghean" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/fxwPrpH/NGHEAN-BEARTV.png", NTV HD | TH Nghệ An
 #https://live.fptplay53.net/fnxsd1/nghean_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=74
+#https://freem3u.xyz/api/live/play.m3u8?vid=74
+https://vmttv.dpdns.org/tv360/?id=nghe-an
 #EXTINF:-1 tvg-id="ninhbinh" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/6WW75Cz/NINHBINH-BEARTV.png", NTV HD | TH Ninh Bình
 #https://live.fptplay53.net/fnxsd1/ninhbinh_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=75
+#https://freem3u.xyz/api/live/play.m3u8?vid=75
+https://vmttv.dpdns.org/tv360/?id=ninh-binh
 #EXTINF:-1 tvg-id="khanhhoa1" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/hWG82NP/KHANHHOA-BEARTV.png", KTV1 HD | TH Khánh Hòa
 #https://live.fptplay53.net/epzsd1/khanhhoa01_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=76
+#https://freem3u.xyz/api/live/play.m3u8?vid=76
+https://vmttv.dpdns.org/tv360/?id=khanh-hoa-1
 #EXTINF:-1 tvg-id="phutho" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/7SSr7KH/Phu-Tho-BEARTV.png", PTV HD | TH Phú Thọ
 #https://live.fptplay53.net/fnxsd1/phutho_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=77
+#https://freem3u.xyz/api/live/play.m3u8?vid=77
+https://vmttv.dpdns.org/tv360/?id=phu-tho
 #EXTINF:-1 tvg-id="quangngai" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/605WQ10L/QNg-TV1.webp", QNgTV1 - Báo và PTTH Quảng Ngãi
 #https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8
 #https://live.fptplay53.net/epzsd1/quangngai_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=81
+#https://freem3u.xyz/api/live/play.m3u8?vid=81
+https://vmttv.dpdns.org/tv360/?id=quang-ngai
 #EXTINF:-1 tvg-id="quangngai2" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/7NQRSTM9/QNg-TV2.webp", QNgTV2 - Báo và PTTH Quảng Ngãi
 #https://247.dpdns.org/module/IPTV/?id=QNgTV2&accKenh=vuminhthanh1
 #https://ott3.nethubtv.vn/live/bentretv/chunklist_2.m3u8
 https://tv.vietanhtv.top/vieon/vieon.php?id=kon-tum-1
 #EXTINF:-1 tvg-id="quangninh1" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/5hkJWkY/Quang-Ninh1-BEARTV.webp", QTV1 HD | TH Quảng Ninh
 #https://live.fptplay53.net/fnxsd1/quangninh1_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=82
+#https://freem3u.xyz/api/live/play.m3u8?vid=82
+https://vmttv.dpdns.org/tv360/?id=quang-ninh-1
 #EXTINF:-1 tvg-id="quangninh3" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/c3v2x4X/Quang-Ninh3-BEARTV.webp", QTV3 HD | TH Quảng Ninh
 #https://live.fptplay53.net/fnxsd1/quangninh3_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=134
+#https://freem3u.xyz/api/live/play.m3u8?vid=134
+https://vmttv.dpdns.org/tv360/?id=quang-ninh-3
 #EXTINF:-1 tvg-id="quangtri" group-title="🇻🇳| Địa phương" tvg-logo="https://freem3u.xyz/static/images/diaphuong/caicach/quangtri.png", QRTV HD | TH Quảng Trị
 #https://live.fptplay53.net/epzsd1/quangtri_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=83
+#https://freem3u.xyz/api/live/play.m3u8?vid=83
+https://vmttv.dpdns.org/tv360/?id=quang-tri
 #EXTINF:-1 tvg-id="sonla" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/z5Q0bkz/sonlatv-BEARTV.png", STV HD | TH Sơn La
 #https://live.fptplay53.net/fnxsd1/sonla_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=85
+#https://freem3u.xyz/api/live/play.m3u8?vid=85
+https://vmttv.dpdns.org/tv360/?id=son-la
 #EXTINF:-1 tvg-id="tayninh1" group-title="🇻🇳| Địa phương" tvg-logo="https://freem3u.xyz/static/images/diaphuong/caicach/tayninh.png", TTV11 HD | TH Tây Ninh
 #https://live.fptplay53.net/epzsd1/tayninh01_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=72
+#https://freem3u.xyz/api/live/play.m3u8?vid=72
+https://vmttv.dpdns.org/tv360/?id=tay-ninh-1
 #EXTINF:-1 tvg-id="thainguyen" group-title="🇻🇳| Địa phương" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/07/01/07/1751329966912/3ddadef93c24_640_360.png", TN1 HD | TH Thái Nguyên
 #https://live.fptplay53.net/fnxsd1/thainguyen_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=88
+#https://freem3u.xyz/api/live/play.m3u8?vid=88
+https://vmttv.dpdns.org/tv360/?id=thai-nguyen
 #EXTINF:-1 tvg-id="thanhhoa" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/pr7CGhb/THANHHOA-BEARTV.png", TTV HD | TH Thanh Hóa
 #https://live.fptplay53.net/fnxsd1/thanhhoa_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=89
+#https://freem3u.xyz/api/live/play.m3u8?vid=89
+https://vmttv.dpdns.org/tv360/?id=thanh-hoa
 #EXTINF:-1 tvg-id="hue" group-title="🇻🇳| Địa phương" tvg-logo="https://i.imgur.com/q5MBibm.png", TRT | TH Thừa Thiên Huế
 #https://live.fptplay53.net/epzsd1/hue_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=63
+#https://freem3u.xyz/api/live/play.m3u8?vid=63
+https://vmttv.dpdns.org/tv360/?id=hue
 #EXTINF:-1 tvg-id="tuyenquang" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/Hp6pHKp/TUYENQUANG-BEARTV.png", TTV HD | TH Tuyên Quang
 #https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=92
+#https://freem3u.xyz/api/live/play.m3u8?vid=92
+https://vmttv.dpdns.org/tv360/?id=tuyen-quang
+
+
+
+
+
 #EXTINF:-1 tvg-id="boxmovie1" group-title="🇧🌎🇽" tvg-logo="https://i.ibb.co/FDmymrV/Box-Movie1-BEARTV.png", Box Movie 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
