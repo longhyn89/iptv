@@ -330,7 +330,8 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="sctv5hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/8DMRX6x/SCTV5.png", SCTV5 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://vmttv.dpdns.org/VTVGo/?sctv5
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592
+#https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592&expires=1798159584&token=b4b1765eaa2b836676cfa774e510cdcb
 #EXTINF:-1 tvg-id="sctv6hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/DDf1zhNX/SCTV6-logo-2011.webp", SCTV6 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://vmttv.dpdns.org/VTVGo/?sctv6
@@ -371,7 +372,8 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="sctv10hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/LhqTgJ6N/SCTV10-logo-2011.webp", SCTV10 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://vmttv.dpdns.org/VTVGo/?sctv10
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv10-0faf313b
+#https://tv.vietanhtv.top/sctv/tv.php?id=sctv10-0faf313b
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv10-0faf313b&expires=1798159584&token=7adb4ab022aec2d6e6d87e5c8b8c55e2
 #EXTINF:-1 tvg-id="sctv11hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/Jy3cThG/sctv11-hd-BEARTV.png", SCTV11 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
