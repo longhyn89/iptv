@@ -29,44 +29,7 @@
             "version": "1.0.0",
             "scriptUrl": "https://raw.githubusercontent.com/longhyn89/iptv/refs/heads/main/rophim.js",
             "iconUrl": "https://raw.githubusercontent.com/hieu-TQS/movie-SuperOK/refs/heads/main/icons/rophim.png"
-        },
-        {
-            "id": "missav",
-            "name": "MissAV (ALL)",
-            "version": "1.0.0",
-            "scriptUrl": "https://raw.githubusercontent.com/longhyn89/iptv/refs/heads/main/missav.js",
-            "iconUrl": "https://raw.githubusercontent.com/youngbi/repo/main/plugins/missav.ico"
-        },
-        {
-            "id": "vlxx",
-            "name": "VLXX (EXO)",
-            "version": "1.0.3",
-            "scriptUrl": "https://raw.githubusercontent.com/longhyn89/iptv/refs/heads/main/vlxx.js",
-            "iconUrl": "https://raw.githubusercontent.com/youngbi/repo/main/plugins/vlxx.ico"
-        },
-        {
-            "id": "xnhau",
-            "name": "Xnhau (ALL)",
-            "version": "1.1.0",
-            "scriptUrl": "https://raw.githubusercontent.com/longhyn89/iptv/refs/heads/main/xnhau.js",
-            "iconUrl": "https://raw.githubusercontent.com/hieu-TQS/movie-SuperOK/refs/heads/main/icons/xnhau.png"
-        },
-        {
-            "id": "sexliveporn",
-            "name": "SEX live porn (EXO)",
-            "version": "1.0.1",
-            "scriptUrl": "https://raw.githubusercontent.com/longhyn89/iptv/refs/heads/main/sexliveporn.js",
-            "iconUrl": "https://raw.githubusercontent.com/hieu-TQS/movie-SuperOK/refs/heads/main/icons/sexliveporn.png"
-        },
-        {
-            "id": "xasiat",
-            "name": "XXX Châu Á (ALL)",
-            "version": "1.0.1",
-            "scriptUrl": "https://raw.githubusercontent.com/longhyn89/iptv/refs/heads/main/xasiat.js",
-            "iconUrl": "https://raw.githubusercontent.com/hieu-TQS/movie-SuperOK/refs/heads/main/icons/xasiat.png"
         }
-       
         
-        
-    ]
+       ]
 }
