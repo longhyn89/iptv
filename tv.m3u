@@ -293,7 +293,8 @@ https://s7484.cdn.mytvnet.vn/pkg20/__cl/gvtsig/vstv485/manifest.mpd
 https://liveatmvng.vtvprime.vn/live/data8/SCTV1/Live_DASHDRM/SCTV1.mpd
 #EXTINF:-1 tvg-id="sctv1" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/DYVGW60/sctv1-hd-BEARTV.png", SCTV1 HD Dự Phòng
 #https://vmttv.dpdns.org/VTVGo/?sctv1
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
+#https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
+https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec&expires=1798698627&token=465afbbddd69decdea7aab8544b9703f
 #EXTINF:-1 tvg-id="sctv2hd" group-title="💚| SCTV" tvg-logo="https://i.ibb.co/cctcsNH/sctv2-hd-BEARTV.png", SCTV2 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
