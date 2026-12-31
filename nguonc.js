@@ -2,21 +2,18 @@
 // CONFIGURATION & METADATA
 // =============================================================================
 
-var popuphtml = "";
-
 function getManifest() {
     return JSON.stringify({
         "id": "nguoncnew",
         "name": "NguonC",
-        "version": "1.0.5",
+        "version": "1.0.3",
         "description": "Nguồn C phim bộ, phim lẻ chất lượng cao.",
         "info": "Nguồn C phim bộ, phim lẻ chất lượng cao.",
         "baseUrl": "https://phim.nguonc.com",
         "iconUrl": "https://raw.githubusercontent.com/hieu-TQS/movie-SuperOK/refs/heads/main/icons/nguoncnew.png",
         "isEnabled": true,
         "type": "MOVIE",
-        "playerType": "exoplayer",
-        "popup_html": popuphtml
+        "playerType": "embed"
     });
 }
 
@@ -31,24 +28,12 @@ function getHomeSections() {
 }
 
 function getPrimaryCategories() {
-    var base = [
+    return JSON.stringify([
         { name: 'Phim lẻ', slug: 'phim-le' },
         { name: 'Phim bộ', slug: 'phim-bo' },
         { name: 'TV Shows', slug: 'tv-shows' },
         { name: 'Hoạt hình', slug: 'hoat-hinh' }
-    ];
-    try {
-        var genres = JSON.parse(parseCategoriesResponse(""));
-        var seen = {};
-        base.forEach(function (x) { seen[x.slug] = true; });
-        genres.forEach(function (g) {
-            if (g && g.slug && !seen[g.slug]) {
-                seen[g.slug] = true;
-                base.push({ name: g.name, slug: g.slug });
-            }
-        });
-    } catch (e) {}
-    return JSON.stringify(base);
+    ]);
 }
 
 function getFilterConfig() {
@@ -108,19 +93,15 @@ function getUrlList(slug, filtersJson) {
         }
 
         return "https://phim.nguonc.com/api/films/the-loai/" + slug + "?page=" + page + "&sort=" + sort;
+
     } catch (e) {
         return "https://phim.nguonc.com/api/films/phim-moi-cap-nhat?page=1";
     }
 }
 
 function getUrlSearch(keyword, filtersJson) {
-    try {
-        var filters = JSON.parse(filtersJson || "{}");
-        var page = filters.page || 1;
-        return "https://phim.nguonc.com/api/films/search?keyword=" + encodeURIComponent(keyword) + "&page=" + page;
-    } catch (e) {
-        return "https://phim.nguonc.com/api/films/search?keyword=" + encodeURIComponent(keyword);
-    }
+    var filters = JSON.parse(filtersJson || "{}");
+    return "https://phim.nguonc.com/api/films/search?keyword=" + encodeURIComponent(keyword);
 }
 
 function getUrlDetail(slug) {
@@ -136,7 +117,7 @@ function getUrlYears() { return "https://phim.nguonc.com"; }
 // PARSERS
 // =============================================================================
 
-function parseListResponse(apiResponseJson, url) {
+function parseListResponse(apiResponseJson) {
     try {
         var response = JSON.parse(apiResponseJson);
         var data = response.data || {};
@@ -209,6 +190,7 @@ function parseMovieDetail(apiResponseJson) {
                     serverItems.forEach(function (ep) {
                         var embed = ep.embed || ep.link_embed || "";
                         var m3u8 = ep.m3u8 || ep.link_m3u8 || "";
+
                         var link = embed || m3u8;
 
                         if (link) {
@@ -267,283 +249,433 @@ function parseMovieDetail(apiResponseJson) {
     }
 }
 
-// =============================================================================
-// DIRECT STREAM RESOLVER (BOOTSTRAP / ISSUE / AES-GCM)
-// =============================================================================
-
-var NGUONC_UA = "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36";
-var NGUONC_REF = "https://embed.streamc.xyz/";
-
-function nguoncOrigin(url) {
-    var m = /^(https?:\/\/[^\/]+)/i.exec(String(url || ""));
-    return m ? m[1] : "";
-}
-
-function nguoncPostJson(api, payload, referer) {
-    if (typeof httpRequest !== "function") {
-        throw new Error("http_request_missing");
+function decodeBase64(input) {
+    if (!input) return "";
+    if (typeof atob === 'function') {
+        try { return atob(input); } catch (e) {}
     }
-    return httpRequest(api, {
-        method: "POST",
-        headers: {
-            "Content-Type": "application/json",
-            "Accept": "*/*",
-            "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7",
-            "User-Agent": NGUONC_UA,
-            "Referer": referer || NGUONC_REF,
-            "Origin": nguoncOrigin(api)
-        },
-        body: JSON.stringify(payload)
-    });
-}
-
-function nguoncHexToB64(hex) {
-    var h = String(hex || "").replace(/[^0-9a-f]/gi, "");
-    var raw = "";
-    for (var i = 0; i + 1 < h.length; i += 2) {
-        raw += String.fromCharCode(parseInt(h.substr(i, 2), 16));
+    var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=';
+    var str = String(input).replace(/=+$/, '');
+    var output = '';
+    for (var bc = 0, bs, buffer, idx = 0; buffer = str.charAt(idx++); ~buffer && (bs = bc % 4 ? bs * 64 + buffer : buffer, bc++ % 4) ? output += String.fromCharCode(255 & bs >> (-2 * bc & 6)) : 0) {
+        buffer = chars.indexOf(buffer);
     }
-    var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
-    var out = "";
-    for (var j = 0; j < raw.length; j += 3) {
-        var b0 = raw.charCodeAt(j);
-        var b1 = j + 1 < raw.length ? raw.charCodeAt(j + 1) : NaN;
-        var b2 = j + 2 < raw.length ? raw.charCodeAt(j + 2) : NaN;
-        out += chars.charAt((b0 >> 2) & 63);
-        out += chars.charAt(((b0 & 3) << 4) | (isNaN(b1) ? 0 : ((b1 >> 4) & 15)));
-        if (isNaN(b1)) { out += "=="; break; }
-        out += chars.charAt(((b1 & 15) << 2) | (isNaN(b2) ? 0 : ((b2 >> 6) & 3)));
-        if (isNaN(b2)) { out += "="; break; }
-        out += chars.charAt(b2 & 63);
-    }
-    return out;
-}
-
-function nguoncBootstrapDecrypt(envelope, api) {
-    if (!envelope || envelope.format !== "aesgcm-v1" || !envelope.iv || !envelope.data) return envelope;
-    if (
-        typeof AppCrypto === "undefined" ||
-        typeof AppCrypto.sha256B64 !== "function" ||
-        typeof AppCrypto.aesGcmDecryptB64 !== "function"
-    ) {
-        throw new Error("native_crypto_missing");
-    }
-    var aad = "stream-bootstrap-v1\n" + String(api || "");
-    var aadB64 = btoa(aad);
-    var keyB64 = AppCrypto.sha256B64(aadB64);
-    var ptB64 = AppCrypto.aesGcmDecryptB64(keyB64, nguoncHexToB64(envelope.iv), aadB64, envelope.data);
-    if (!ptB64) throw new Error("bootstrap decrypt fail");
-    return JSON.parse(atob(ptB64));
-}
-
-function nguoncDecryptPlaylist(text, videoHash) {
-    if (!text || text.indexOf("#ENC-AESGCM;") === -1) return text;
-    if (
-        typeof AppCrypto === "undefined" ||
-        typeof AppCrypto.hmacSha256B64 !== "function" ||
-        typeof AppCrypto.aesGcmDecryptB64 !== "function"
-    ) {
-        throw new Error("native_crypto_missing");
-    }
-    var lines = String(text).split(/\r?\n/);
-    var m = /^#ENC-AESGCM;iv=([a-fA-F0-9]{24})$/.exec(lines[1] || "");
-    if (!m || lines.length < 4) throw new Error("playlist envelope invalid");
-    var keyB64 = AppCrypto.hmacSha256B64(btoa("stream-derive-v1"), btoa(String(videoHash || "")));
-    var ptB64 = AppCrypto.aesGcmDecryptB64(keyB64, nguoncHexToB64(m[1]), "", lines[3]);
-    if (!ptB64) throw new Error("playlist decrypt fail");
-    return atob(ptB64);
-}
-
-function nguoncBootstrap(api, referer) {
-    var frameOrigin = String(referer || NGUONC_REF).replace(/\/+$/, "");
-    var res = nguoncPostJson(api, {
-        action: "bootstrap",
-        referrer: referer || NGUONC_REF,
-        frame_origins: [frameOrigin],
-        request_grant: true,
-        playlist_format: "aesgcm-v2",
-        pretty_url: true,
-        path_chunks: true,
-        bootstrap_format: "aesgcm-v1"
-    }, referer);
-    if (!res || res.status !== 200) throw new Error("bootstrap HTTP " + (res ? res.status : "?"));
-    return nguoncBootstrapDecrypt(JSON.parse(res.body), api);
-}
-
-function nguoncAbsoluteUrl(base, rel) {
-    rel = String(rel || "").trim();
-    if (!rel) return rel;
-    if (/^(https?:|data:|blob:)/i.test(rel)) return rel;
-    if (rel.indexOf("//") === 0) {
-        var pm = /^(https?:)/i.exec(base);
-        return pm ? pm[1] + rel : rel;
-    }
-    if (rel.charAt(0) === "/") return nguoncOrigin(base) + rel;
-    if (rel.charAt(0) === "#") return base + rel;
-    if (rel.charAt(0) === "?") return base.split("?")[0] + rel;
-    var i = base.lastIndexOf("/");
-    return (i > base.indexOf("://") + 2 ? base.substring(0, i + 1) : base + "/") + rel;
-}
-
-function nguoncAbsolutizePlaylist(m3u8, base) {
-    var lines = String(m3u8 || "").split(/\r?\n/);
-    for (var i = 0; i < lines.length; i++) {
-        var t = lines[i].trim();
-        if (!t) continue;
-        if (t.charAt(0) !== "#") {
-            lines[i] = nguoncAbsoluteUrl(base, t);
-            continue;
-        }
-        lines[i] = lines[i].replace(/URI="([^"]+)"/g, function (m, u) {
-            return 'URI="' + nguoncAbsoluteUrl(base, u) + '"';
-        });
-    }
-    return lines.join("\n");
-}
-
-function nguoncResolve(embedUrl) {
-    var api = String(embedUrl || "").split("|")[0];
-    if (!/^https?:\/\//i.test(api)) throw new Error("URL embed không hợp lệ");
-
-    var refs = [NGUONC_REF, "https://phim.nguonc.com/"];
-    var boot = null;
-    var lastError = null;
-    for (var i = 0; i < refs.length; i++) {
-        try {
-            var candidate = nguoncBootstrap(api, refs[i]);
-            if (!candidate.turnstileEnabled && candidate.bootstrap) {
-                boot = candidate;
-                break;
-            }
-            lastError = new Error("Turnstile bật với referer " + refs[i]);
-        } catch (e) {
-            lastError = e;
-        }
-    }
-    if (!boot) throw (lastError || new Error("Không lấy được bootstrap"));
-
-    var requestApi = boot.api || api;
-    var frameOrigin = NGUONC_REF.replace(/\/+$/, "");
-    var issueRes = nguoncPostJson(requestApi, {
-        action: "issue",
-        bootstrap: boot.bootstrap,
-        turnstile_response: "",
-        playlist_format: "aesgcm-v2",
-        pretty_url: true,
-        path_chunks: true,
-        frame_origins: [frameOrigin]
-    }, NGUONC_REF);
-    if (!issueRes || issueRes.status !== 200) throw new Error("issue HTTP " + (issueRes ? issueRes.status : "?"));
-    var issue = JSON.parse(issueRes.body);
-    if (!issue.playlist) throw new Error("issue không trả playlist");
-
-    var apiOrigin = nguoncOrigin(requestApi);
-    var playlistOrigin = nguoncOrigin(issue.playlist) || apiOrigin;
-    var plHeaders = {
-        "Accept": "*/*",
-        "User-Agent": NGUONC_UA,
-        "Referer": NGUONC_REF,
-        "Origin": apiOrigin
-    };
-    if (issue.s02d) {
-        if (issue.s02d.proof) plHeaders["X-Stream-Proof"] = String(issue.s02d.proof);
-        if (issue.s02d.ticket) plHeaders["X-Stream-Ticket"] = String(issue.s02d.ticket);
-    }
-
-    if (typeof httpRequest !== "function") throw new Error("http_request_missing");
-    var plRes = httpRequest(issue.playlist, { method: "GET", headers: plHeaders });
-    if (!plRes || plRes.status !== 200) throw new Error("playlist HTTP " + (plRes ? plRes.status : "?"));
-
-    var m3u8 = String(plRes.body || "").replace(/^\uFEFF/, "").trim();
-    if (m3u8.indexOf("#EXTM3U") !== 0) throw new Error("Playlist không hợp lệ");
-    m3u8 = nguoncDecryptPlaylist(m3u8, boot.video || issue.video || "");
-    if (m3u8.indexOf("#EXTM3U") !== 0) throw new Error("Playlist decrypt không hợp lệ");
-    m3u8 = nguoncAbsolutizePlaylist(m3u8, issue.playlist);
-
-    var result = {
-        m3u8Content: m3u8,
-        baseUrl: issue.playlist,
-        url: issue.playlist,
-        mimeType: "application/x-mpegURL",
-        isEmbed: false,
-        headers: {
-            "User-Agent": NGUONC_UA,
-            "Referer": playlistOrigin + "/",
-            "Origin": playlistOrigin,
-            "Accept": "*/*"
-        },
-        subtitles: []
-    };
-
-    try {
-        if (typeof Blob !== "undefined" && typeof URL !== "undefined" && URL.createObjectURL) {
-            result.url = URL.createObjectURL(new Blob([m3u8], {
-                type: "application/vnd.apple.mpegurl"
-            })) + "#.m3u8";
-        }
-    } catch (e) {}
-
-    return result;
-}
-
-function nguoncEmbedResult(url) {
-    var api = String(url || "").split("|")[0];
-    return {
-        url: api,
-        mimeType: "text/html",
-        isEmbed: true,
-        headers: {
-            "Referer": NGUONC_REF,
-            "Origin": NGUONC_REF,
-            "User-Agent": NGUONC_UA,
-            "Accept": "*/*",
-            "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7"
-        },
-        subtitles: []
-    };
-}
-
-var __nguoncStreamCache = {};
-
-function nguoncResolveCached(api) {
-    var key = String(api || "");
-    var now = Date.now();
-    var hit = __nguoncStreamCache[key];
-    if (hit && hit.data && (now - hit.at) < 60000) return hit.data;
-    var data = nguoncResolve(key);
-    __nguoncStreamCache[key] = { at: now, data: data };
-    return data;
-}
-
-function getStreamLink(episodeId, datasend) {
-    try {
-        var api = String(episodeId || "").split("|")[0];
-        if (!/^https?:\/\//i.test(api)) return "";
-        return JSON.stringify(nguoncResolveCached(api));
-    } catch (e) {
-        return "";
-    }
+    return output;
 }
 
 function parseDetailResponse(html, url) {
-    var api = String(url || html || "").split("|")[0];
     try {
-        try {
-            if (typeof window !== "undefined" && window.__HTTP_CACHE__ && api) {
-                delete window.__HTTP_CACHE__[api];
+        var hostOrigin = "https://embed.streamc.xyz";
+        if (url && url.indexOf("http") === 0) {
+            var parts = url.split("/");
+            if (parts.length >= 3) {
+                hostOrigin = parts[0] + "//" + parts[2];
             }
-        } catch (cacheErr) {}
-
-        var result = nguoncResolveCached(api);
-        return JSON.stringify(result);
+        }
+        var customjs = textJS();
+        return JSON.stringify({
+            "url": url,
+            "isEmbed": true,
+            "headers": {
+                "Referer": "https://phim.nguonc.com/",
+                "Origin": hostOrigin,
+                "Bypass-AdBlock": "true",
+                "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+                "Accept": "*/*",
+                "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7",
+                "Custom-Js": customjs.trim()
+            },
+            "subtitles": []
+        });
+        
     } catch (e) {
-        return JSON.stringify(nguoncEmbedResult(api));
+        return JSON.stringify({ "url": "", "headers": {} });
     }
 }
 
-// =============================================================================
-// METADATA PARSERS & IMAGE
-// =============================================================================
+function textJS() {
+    return `
+(function() {
+    'use strict';
+
+    // 1. Defeat Anti-Adblock checks & fake window.open
+    var fakeWin = {
+        closed: false,
+        focus: function(){},
+        blur: function(){},
+        close: function(){ this.closed = true; },
+        location: { href: 'about:blank', replace: function(){}, assign: function(){}, reload: function(){} },
+        document: {
+            write: function(){},
+            writeln: function(){},
+            open: function(){},
+            close: function(){},
+            createElement: function(){ return document.createElement('div'); },
+            body: { appendChild: function(){} }
+        },
+        opener: window, parent: window, top: window, self: window, window: window
+    };
+
+    try {
+        Object.defineProperty(window, 'open', {
+            get: function() { return function() { return fakeWin; }; },
+            set: function() {},
+            configurable: true
+        });
+    } catch(e) {
+        window.open = function() { return fakeWin; };
+    }
+
+    // Mock ad libraries & global variables
+    window._wau = window._wau || [];
+    window._wau.push = function() {};
+    window.waust = window.waust || {};
+    window.popCash = window.popCash || {};
+    window.ExoLoader = window.ExoLoader || {};
+
+    // Lock anti-adblock flags
+    var falseProps = ['playerBlocked', 'popupFailed', 'isAdBlockActive', 'adBlockDetected', 'adblock', 'adBlocker', 'adsBlocked'];
+    for (var i = 0; i < falseProps.length; i++) {
+        (function(p) {
+            try {
+                window[p] = false;
+                Object.defineProperty(window, p, {
+                    get: function() { return false; },
+                    set: function() {},
+                    configurable: true
+                });
+            } catch(e) {}
+        })(falseProps[i]);
+    }
+
+    var trueProps = ['popupReady', 'hasShownAds', 'canRunAds', 'hasLoadedAds'];
+    for (var j = 0; j < trueProps.length; j++) {
+        (function(p) {
+            try {
+                window[p] = true;
+                Object.defineProperty(window, p, {
+                    get: function() { return true; },
+                    set: function() {},
+                    configurable: true
+                });
+            } catch(e) {}
+        })(trueProps[j]);
+    }
+
+    // Lock blockPlayer
+    try {
+        window.blockPlayer = function() {};
+        Object.defineProperty(window, 'blockPlayer', {
+            get: function() { return function() {}; },
+            set: function() {},
+            configurable: true
+        });
+    } catch(e) {}
+
+    // Suppress adblock failure events
+    var blockEvents = ['popup-failed', 'adblock-detected', 'adblock', 'block-player'];
+    for (var k = 0; k < blockEvents.length; k++) {
+        window.addEventListener(blockEvents[k], function(e) {
+            if (e) {
+                if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
+                if (typeof e.stopPropagation === 'function') e.stopPropagation();
+                if (typeof e.preventDefault === 'function') e.preventDefault();
+            }
+        }, true);
+    }
+
+    // Deceive bait elements check (offsetWidth, offsetHeight, getComputedStyle)
+    try {
+        var origGetComputedStyle = window.getComputedStyle;
+        window.getComputedStyle = function(el, pseudo) {
+            var res = origGetComputedStyle.apply(this, arguments);
+            var cls = ((el && el.className) || '') + ' ' + ((el && el.id) || '');
+            if (/(ad|banner|sponsor|adsbox|popup|detector)/i.test(cls)) {
+                return new Proxy(res, {
+                    get: function(target, prop) {
+                        if (prop === 'display') {
+                            var d = target.display;
+                            return (d === 'none') ? 'block' : d;
+                        }
+                        if (prop === 'visibility') {
+                            var v = target.visibility;
+                            return (v === 'hidden') ? 'visible' : v;
+                        }
+                        if (prop === 'opacity') {
+                            var o = target.opacity;
+                            return (o === '0') ? '1' : o;
+                        }
+                        return target[prop];
+                    }
+                });
+            }
+            return res;
+        };
+    } catch(e) {}
+
+    try {
+        var origOffsetHeight = Object.getOwnPropertyDescriptor(HTMLElement.prototype, 'offsetHeight');
+        Object.defineProperty(HTMLElement.prototype, 'offsetHeight', {
+            get: function() {
+                var cls = (this.className || '') + ' ' + (this.id || '');
+                if (/(ad|banner|sponsor|adsbox|popup|detector)/i.test(cls)) {
+                    return 250;
+                }
+                if (origOffsetHeight && origOffsetHeight.get) {
+                    return origOffsetHeight.get.call(this);
+                }
+                return 250;
+            },
+            configurable: true
+        });
+        var origOffsetWidth = Object.getOwnPropertyDescriptor(HTMLElement.prototype, 'offsetWidth');
+        Object.defineProperty(HTMLElement.prototype, 'offsetWidth', {
+            get: function() {
+                var cls = (this.className || '') + ' ' + (this.id || '');
+                if (/(ad|banner|sponsor|adsbox|popup|detector)/i.test(cls)) {
+                    return 300;
+                }
+                if (origOffsetWidth && origOffsetWidth.get) {
+                    return origOffsetWidth.get.call(this);
+                }
+                return 300;
+            },
+            configurable: true
+        });
+    } catch(e) {}
+
+    // Inject styles: ensure player & video take 100vw/100vh, preserve controlbar/timeline
+    var style = document.createElement('style');
+    style.innerHTML = 'body, html { background: black !important; overflow: hidden !important; margin: 0; padding: 0; width: 100vw; height: 100vh; }' +
+        '#player, #video-container, video, iframe[src*="stream"] { display: flex !important; visibility: visible !important; opacity: 1 !important; width: 100vw !important; height: 100vh !important; }' +
+        '.jw-controls, .jw-controlbar, .vjs-control-bar, .plyr__controls, [class*="controlbar"], [class*="controls"] { z-index: 10000 !important; }';
+    if (document.head) { document.head.appendChild(style); } else { document.addEventListener('DOMContentLoaded', function() { document.head.appendChild(style); }); }
+
+    // Helper: Safe base64 decode
+    function safeAtob(str) {
+        if (!str) return "";
+        if (typeof atob === 'function') {
+            try { return atob(str); } catch(e) {}
+        }
+        var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=';
+        var strNorm = String(str).replace(/=+$/, '');
+        var output = '';
+        for (var bc = 0, bs, buffer, idx = 0; buffer = strNorm.charAt(idx++); ~buffer && (bs = bc % 4 ? bs * 64 + buffer : buffer, bc++ % 4) ? output += String.fromCharCode(255 & bs >> (-2 * bc & 6)) : 0) {
+            buffer = chars.indexOf(buffer);
+        }
+        return output;
+    }
+
+    // Extract stream URL from data-obf attribute
+    function extractStreamFromDom() {
+        var playerEl = document.getElementById('player') || document.querySelector('[data-obf]');
+        if (playerEl) {
+            var obf = playerEl.getAttribute('data-obf') || (playerEl.dataset ? playerEl.dataset.obf : '');
+            if (obf && !window.streamURL) {
+                try {
+                    var jsonStr = safeAtob(obf);
+                    if (jsonStr) {
+                        var streamData = JSON.parse(jsonStr);
+                        if (streamData && streamData.sUb) {
+                            var subPath = streamData.sUb;
+                            if (subPath.indexOf('/') !== 0 && subPath.indexOf('http') !== 0) {
+                                subPath = '/' + subPath;
+                            }
+                            var fullUrl = (subPath.indexOf('http') === 0) ? subPath : (location.origin + subPath);
+                            if (fullUrl.indexOf('?d=1') === -1 && fullUrl.indexOf('&d=1') === -1) {
+                                fullUrl += (fullUrl.indexOf('?') > -1 ? '&' : '?') + 'd=1';
+                            }
+                            window.streamURL = fullUrl;
+                            window.videoHash = streamData.hD || '';
+                        }
+                    }
+                } catch(e) {}
+            }
+        }
+    }
+
+    // Connect video events to Native AndroidBridge
+    function hookVideoBridge(video) {
+        if (!video || video._bridgeHooked) return;
+        video._bridgeHooked = true;
+        video.style.width = '100%';
+        video.style.height = '100%';
+        video.style.objectFit = 'contain';
+        video.controls = true;
+
+        function reportPlay() {
+            if (window.AndroidBridge && typeof window.AndroidBridge.onVideoPlaying === 'function') {
+                window.AndroidBridge.onVideoPlaying();
+            }
+        }
+        function reportPause() {
+            if (window.AndroidBridge && typeof window.AndroidBridge.onVideoPaused === 'function') {
+                window.AndroidBridge.onVideoPaused();
+            }
+        }
+        function reportEnded() {
+            if (window.AndroidBridge && typeof window.AndroidBridge.onVideoEnded === 'function') {
+                window.AndroidBridge.onVideoEnded();
+            }
+        }
+        function reportError() {
+            if (window.AndroidBridge && typeof window.AndroidBridge.onVideoError === 'function') {
+                window.AndroidBridge.onVideoError();
+            }
+        }
+        function reportTime() {
+            if (window.AndroidBridge && typeof window.AndroidBridge.onTimeUpdate === 'function' && video.duration) {
+                window.AndroidBridge.onTimeUpdate(video.currentTime, video.duration);
+            }
+        }
+
+        video.addEventListener('play', reportPlay);
+        video.addEventListener('playing', reportPlay);
+        video.addEventListener('pause', reportPause);
+        video.addEventListener('ended', reportEnded);
+        video.addEventListener('error', reportError);
+        video.addEventListener('timeupdate', reportTime);
+        video.addEventListener('loadeddata', function() {
+            video.controls = true;
+            if (video.paused) {
+                video.play().catch(function() { video.muted = true; video.play(); });
+            }
+        });
+
+        if (!video.paused) reportPlay();
+    }
+
+    // Load Hls.js script dynamically
+    function ensureHlsJs(callback) {
+        if (typeof window.Hls !== 'undefined') {
+            callback();
+            return;
+        }
+        var script = document.createElement('script');
+        script.src = 'https://cdn.jsdelivr.net/npm/hls.js@latest';
+        script.async = false;
+        script.onload = function() { callback(); };
+        script.onerror = function() { callback(); };
+        (document.head || document.documentElement).appendChild(script);
+    }
+
+    // Fallback direct playback using HLS.js
+    function triggerDirectPlayback(srcUrl) {
+        if (window._directVideoAttached) return;
+        var targetSrc = srcUrl || window.streamURL;
+        if (!targetSrc) return;
+
+        var video = document.querySelector('video');
+        if (!video) {
+            video = document.createElement('video');
+            video.id = 'direct-streamc-video';
+            video.autoplay = true;
+            video.controls = true;
+            video.setAttribute('playsinline', '');
+            video.setAttribute('webkit-playsinline', '');
+            video.style.cssText = 'width:100%;height:100%;object-fit:contain;background:#000;';
+            var container = document.getElementById('player') || document.body;
+            container.appendChild(video);
+        }
+        window._directVideoAttached = true;
+        hookVideoBridge(video);
+
+        ensureHlsJs(function() {
+            if (window.Hls && window.Hls.isSupported && window.Hls.isSupported()) {
+                try {
+                    if (window._hlsInstance) {
+                        window._hlsInstance.destroy();
+                    }
+                    var hls = new window.Hls({
+                        enableWorker: false,
+                        lowLatencyMode: false,
+                        xhrSetup: function(xhr, url) {
+                            xhr.withCredentials = false;
+                        }
+                    });
+                    window._hlsInstance = hls;
+                    hls.loadSource(targetSrc);
+                    hls.attachMedia(video);
+                    hls.on(window.Hls.Events.MANIFEST_PARSED, function() {
+                        video.play().catch(function(){ video.muted = true; video.play(); });
+                    });
+                } catch(e) {
+                    video.src = targetSrc;
+                    video.play().catch(function(){ video.muted = true; video.play(); });
+                }
+            } else {
+                video.src = targetSrc;
+                video.play().catch(function(){ video.muted = true; video.play(); });
+            }
+        });
+    }
+
+    // Main execution cycle
+    function checkAndRun() {
+        extractStreamFromDom();
+
+        // Check if a video element already exists on page
+        var v = document.querySelector('video');
+        if (v) {
+            hookVideoBridge(v);
+            if (v.paused) {
+                v.play().catch(function() { v.muted = true; v.play(); });
+            }
+            return;
+        }
+
+        // Auto click resume button if present
+        var resumeBtn = document.getElementById('resumeBtn');
+        if (resumeBtn) {
+            try { resumeBtn.click(); } catch(e) {}
+        }
+
+        // Try JWPlayer play if available
+        if (typeof window.jwplayer === 'function') {
+            try {
+                var jw = window.jwplayer('player') || window.jwplayer();
+                if (jw && typeof jw.play === 'function') {
+                    jw.play();
+                }
+            } catch(e) {}
+        }
+
+        // Purge any adblock warning screen (except Turnstile container)
+        var adScreens = document.querySelectorAll('.adblock-screen, div[class*="adblock"], div[id*="adblock"], div[class*="ad-block"], div[id*="ad-block"]');
+        for (var m = 0; m < adScreens.length; m++) {
+            try {
+                if (adScreens[m] && adScreens[m].id !== 'block-player' && adScreens[m].parentNode) {
+                    adScreens[m].parentNode.removeChild(adScreens[m]);
+                }
+            } catch(e) {}
+        }
+    }
+
+    // Run periodic checks
+    var checkCount = 0;
+    var checkInterval = setInterval(function() {
+        checkCount++;
+        checkAndRun();
+
+        // If after 3 seconds (6 checks) no video is playing and we have streamURL, force HLS.js
+        if (checkCount >= 6 && !document.querySelector('video') && window.streamURL && !window._directVideoAttached) {
+            triggerDirectPlayback(window.streamURL);
+        }
+
+        if (checkCount >= 20) {
+            clearInterval(checkInterval);
+        }
+    }, 500);
+
+    // Immediate check
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', checkAndRun);
+    } else {
+        checkAndRun();
+    }
+})();
+`;
+}
 
 function parseCategoriesResponse(apiResponseJson) {
     var genres = [
@@ -608,14 +740,3 @@ function getImageUrl(path) {
     if (path.indexOf("http") === 0) return path;
     return "https://img.phimapi.com/" + path;
 }
-
-(function () {
-    try {
-        if (typeof window === "undefined" || typeof document === "undefined" || typeof window.parseDetailResponse !== "function") return;
-        Object.defineProperty(window, "parseDetailResponse", {
-            value: window.parseDetailResponse,
-            configurable: false,
-            writable: false
-        });
-    } catch (e) {}
-})();
