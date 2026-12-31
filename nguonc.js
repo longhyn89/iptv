@@ -64,7 +64,7 @@ function getManifest() {
   return JSON.stringify({
     "id": "nguoncnew",
     "name": "Phim NguonC VIP",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "baseUrl": "https://phim.nguonc.com",
     "iconUrl": "https://vaxplugin.alokillgtv.workers.dev/img/icon2/nguoncnew.png",
     "isEnabled": true,
