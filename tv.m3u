@@ -537,9 +537,9 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-plus
 
 
 #EXTINF:-1 tvg-id="antvhd" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/9wxKmLH/ANTV-BEARTV.png", ANTV HD
-#https://live.fptplay53.net/fnxhd2/anninhtv_vhls.smil/chunklist.m3u8
+#https://vmttv.dpdns.org/VTVGo/?antv
 #https://freem3u.xyz/api/live/play.m3u8?vid=20
-https://vmttv.dpdns.org/tv360/?id=antv
+https://tv.vietanhtv.top/vieon/vieon.php?id=an-ninh-hd
 #EXTINF:-1 tvg-id="qpvnhd" group-title="🇻🇳| Địa phương" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/5/5d/QPVN.png", QPVN HD
 #https://live.fptplay53.net/fnxhd1/quocphongvnhd_vhls.smil/chunklist.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?vid=19
