@@ -530,54 +530,43 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-phim
 #EXTINF:-1 tvg-id="htvcplushd" group-title="💛| HTV/HTVC" tvg-logo="https://vietanhtv.id.vn/logo/htvcplus.png ", HTVC Plus HD
 #https://freem3u.xyz/api/live/play.m3u8?vid=132
 https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-plus
-
-
-
-
-
-
 #EXTINF:-1 tvg-id="antvhd" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/9wxKmLH/ANTV-BEARTV.png", ANTV HD
 #https://vmttv.dpdns.org/VTVGo/?antv
 #https://freem3u.xyz/api/live/play.m3u8?vid=20
 https://tv.vietanhtv.top/vieon/vieon.php?id=an-ninh-hd
 #EXTINF:-1 tvg-id="qpvnhd" group-title="🇻🇳| Địa phương" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/5/5d/QPVN.png", QPVN HD
-#https://live.fptplay53.net/fnxhd1/quocphongvnhd_vhls.smil/chunklist.m3u8
+#https://vmttv.dpdns.org/VTVGo/?qpvn-hd
 #https://freem3u.xyz/api/live/play.m3u8?vid=19
-https://vmttv.dpdns.org/tv360/?id=qpvn-hd
+https://tv.vietanhtv.top/vieon/vieon.php?id=quoc-phong-hd
 #EXTINF:-1 tvg-id="hitv" group-title="🇻🇳| Địa phương" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823412691/61627b84a612_640_360.png", HiTV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=hitv
+#https://vmttv.dpdns.org/tv360/?id=hitv
+https://freem3u.xyz/api/live/play.m3u8?vid=32
 #EXTINF:-1 tvg-id="youtv" group-title="🇻🇳| Địa phương" tvg-logo="https://img-ali1.tv360.vn/image1/2020_09_23/1600823396313/7b474bf7bbce_640_360.png", YouTV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#https://freem3u.xyz/api/live/play.m3u8?vid=31
-https://vmttv.dpdns.org/tv360/?id=youtv
+#https://vmttv.dpdns.org/tv360/?id=youtv
+https://freem3u.xyz/api/live/play.m3u8?vid=31
 #EXTINF:-1 tvg-id="vinhlong1hd" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/2MVntS3/THVL1-HD-BEARTV.png", THVL1 HD - Báo và PTTH Vĩnh Long
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#https://live.fptplay53.net/epzhd2/vinhlong1_vhls.smil/chunklist.m3u8
-#https://freem3u.xyz/api/live/play.m3u8?vid=25
-https://vmttv.dpdns.org/tv360/?id=vinh-long-1
+#https://vmttv.dpdns.org/tv360/?id=vinh-long-1
+https://freem3u.xyz/api/live/play.m3u8?vid=25
 #EXTINF:-1 tvg-id="vinhlong2hd" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/LJWVVRp/THVL2-HD-BEARTV.png", THVL2 HD - Báo và PTTH Vĩnh Long
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#https://live.fptplay53.net/epzhd2/vinhlong2_vhls.smil/chunklist.m3u8
-#https://freem3u.xyz/api/live/play.m3u8?vid=26
-https://vmttv.dpdns.org/tv360/?id=vinh-long-2
+#https://vmttv.dpdns.org/tv360/?id=vinh-long-2
+https://freem3u.xyz/api/live/play.m3u8?vid=26
 #EXTINF:-1 tvg-id="vinhlong3hd" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/Y8XFm4Z/THVL3-HD-BEARTV.png", THVL3 HD - Báo và PTTH Vĩnh Long
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#https://live.fptplay53.net/epzhd2/vinhlong3_vhls.smil/chunklist.m3u8
-#https://freem3u.xyz/api/live/play.m3u8?vid=219
-https://vmttv.dpdns.org/tv360/?id=vinh-long-3
+#https://vmttv.dpdns.org/tv360/?id=vinh-long-3
+https://freem3u.xyz/api/live/play.m3u8?vid=219
 #EXTINF:-1 tvg-id="vinhlong4hd" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/F5VZQ8x/THVL4-HD-BEARTV.png", THVL4 HD - Báo và PTTH Vĩnh Long
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#https://vpsttt.vietanhtv.top/tv360/tv360.php?id=220
-#https://live.fptplay53.net/epzhd2/vinhlong4-hd_vhls.smil/chunklist.m3u8
-#https://freem3u.xyz/api/live/play.m3u8?vid=220
-https://vmttv.dpdns.org/tv360/?id=vinh-long-4
+#https://vmttv.dpdns.org/tv360/?id=vinh-long-4
+https://freem3u.xyz/api/live/play.m3u8?vid=220
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/B5RPzLYV/thvl5.png", THVL5 HD - Báo và PTTH Vĩnh Long
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#https://vpsttt.vietanhtv.top/tv360/tv360.php?id=91
-#https://live.fptplay53.net/epzhd2/vinhlong5hd_vhls.smil/chunklist.m3u8
-#https://freem3u.xyz/api/live/play.m3u8?vid=91
-https://vmttv.dpdns.org/tv360/?id=vinh-long-5
+#https://vmttv.dpdns.org/tv360/?id=vinh-long-5
+https://freem3u.xyz/api/live/play.m3u8?vid=91
+
 #EXTINF:-1 tvg-id="hanoi1" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/Y8bq8Fp/HANOI1-TV-BEARTV.png", HanoiTV1 FHD - FPT
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #https://live.fptplay53.net/fnxhd2/hanoitv1_vhls.smil/chunklist.m3u8
