@@ -154,7 +154,7 @@ https://livevlisctcdnw.seenow.vn/livesnv2/STYLE_TV_HD/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"tQl1Hx-jxnb0gs3kdmcN1g","kid":"5Ri7t-hhSn2k2Nl01iSG2g"}]}
 https://livevlisctcdnw.seenow.vn/livesnv2/M_CHANNEL/manifest.mpd
-#EXTINF:-1 tvg-id="ontrending" group-title="💚| VTVcab ON" tvg-logo="https://i.ibb.co/zVQ2Qgf/VTVCAB17.png", Yeah1TV
+#EXTINF:-1 tvg-id="ontrending" group-title="💚| VTVcab ON" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/f0/ON_Trending_TV.png/revision/latest/scale-to-width-down/200?cb=20250401154338&path-prefix=vi", ON Trending TV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
