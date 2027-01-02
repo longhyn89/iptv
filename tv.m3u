@@ -576,7 +576,7 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=ha-noi-1
 #https://vmttv.dpdns.org/VTVGo/?ha-noi-2
 https://freem3u.xyz/api/live/play.m3u8?vid=34
 #EXTINF:-1 tvg-id="angiang1" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/Jz474K1/An-Giang-BEARTV.png", ATV | TH An Giang 1 - Báo và PTTH An Giang
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
 #https://vmttv.dpdns.org/VTVGo/?an-giang
 #https://freem3u.xyz/api/live/play.m3u8?vid=66
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
