@@ -631,14 +631,13 @@ https://live.org.sctvonline.vn/qoVocsfPs5/thdt1/master.m3u8
 #EXTINF:-1 tvg-id="dongthap2" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/Fm6ZT1J/thdt2-BEARTV.png", THĐT2 | TH Đồng Tháp
 #https://freem3u.xyz/api/live/play.m3u8?vid=90
 https://tldigital-babikieumypt-22th2.duckdns.org/THDT2/thdttv2/playlist.m3u8
-
-
-
-
 #EXTINF:-1 tvg-id="gialai" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/n0XJG3Q/GIALAI-BEARTV.png", THGL HD | TH Gia Lai
-#https://live.fptplay53.net/epzsd1/gialai01_hls.smil/chunklist.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?vid=55
-https://vmttv.dpdns.org/tv360/?id=gia-lai
+https://tv.gialaitv.vn/tv.m3u8
+
+
+
+
 #EXTINF:-1 tvg-id="hatinh" group-title="🇻🇳| Địa phương" tvg-logo="https://i.ibb.co/B6qZLG6/HATINH-BEARTV.png", HTTV HD | TH Hà Tĩnh
 #https://wse.hatinhtv.net/live/httv1/chunklist_w1950881898.m3u8
 #https://live.fptplay53.net/fnxsd1/hatinh_hls.smil/chunklist.m3u8
